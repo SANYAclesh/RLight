@@ -10,5 +10,7 @@ RLight is a simple application—uncluttered by heavy visual elements—that con
 3. Install from the following path: .\RLight\RLight Setup\RLight-Setup.exe.
 4. Open RLight application and configure the lighting.
 
+The uninstaller is located in the installation directory. By default, this is C:\Users\USER\AppData\Local\Programs\RLight\
+
 It`s all :)
 
