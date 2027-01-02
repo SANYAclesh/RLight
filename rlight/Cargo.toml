@@ -1,0 +1,32 @@
+[package]
+name = "rlight"
+version = "1.0.0-beta.2"
+edition = "2021"
+description = "Lightweight lighting control for Razer devices"
+license = "GPL-2.0-or-later"
+authors = ["LM"]
+
+[dependencies]
+hidapi = { version = "2", default-features = false, features = ["windows-native"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eframe = { version = "0.32", default-features = false, features = ["glow", "default_fonts"] }
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"
+tray-icon = "0.21"
+winreg = "0.55"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Globalization", "Win32_System_Threading", "Win32_Security"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+hidapi = { version = "2", default-features = false, features = ["linux-native"] }
+eframe = { version = "0.32", default-features = false, features = ["glow", "default_fonts", "x11"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
