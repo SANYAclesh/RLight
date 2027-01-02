@@ -1,0 +1,12 @@
+RLight
+Copyright (C) 2027 SANYAclesh
+
+SPDX-License-Identifier: GPL-2.0-or-later
+
+RLight is free software under the GNU General Public License, version 2 or
+(at your option) any later version. It comes with no warranty.
+See the LICENSE file for the full text.
+
+Device data and protocol details are derived from OpenRazer
+(https://github.com/openrazer/openrazer), GPL-2.0-or-later,
+copyright its respective authors.
